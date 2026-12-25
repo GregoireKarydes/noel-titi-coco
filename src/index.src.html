@@ -139,7 +139,7 @@ h1,h2{font-family:"Fete",Georgia,serif;font-weight:400;margin:0;line-height:1.15
 /* 7. cadeau */
 #s7{overflow:auto;-webkit-overflow-scrolling:touch;background:#f7efdc;color:#2b2a2a;z-index:20}
 #hero{position:relative;height:100%;overflow:hidden;background:#2b2116}
-#hero .ph{position:absolute;top:0;left:0;width:100%;height:100%;background:url(data:image/jpeg;base64,%%COUVENT%%) 62% 60%/cover;-webkit-transform:scale(1.25);transform:scale(1.25);transition:-webkit-transform 7s ease-out;transition:transform 7s ease-out}
+#hero .ph{position:absolute;top:0;left:0;width:100%;height:100%;background:url(data:image/jpeg;base64,%%HERO%%) 45% 50%/cover;-webkit-transform:scale(1.25);transform:scale(1.25);transition:-webkit-transform 7s ease-out;transition:transform 7s ease-out}
 #hero .ombre{position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(rgba(20,14,6,0),rgba(20,14,6,.86))}
 #hero .txt{position:absolute;left:7%;right:7%;bottom:9%;color:#fff}
 #hero .txt p{font-size:24px;margin:0 0 6px;line-height:1.35}
@@ -158,11 +158,12 @@ h1,h2{font-family:"Fete",Georgia,serif;font-weight:400;margin:0;line-height:1.15
 #s7.ouvert .txt>*{opacity:1;-webkit-transform:none;transform:none}
 #s7.ouvert .txt>:nth-child(1){transition-delay:2.2s}#s7.ouvert .txt>:nth-child(2){transition-delay:3.2s}#s7.ouvert .txt>:nth-child(3){transition-delay:4.3s}#s7.ouvert .txt>:nth-child(4){transition-delay:5.4s}
 #suite{max-width:940px;margin:0 auto;padding:44px 24px 40px}
-.duo{overflow:hidden;margin:0 -10px 34px}
+.duo{overflow:hidden;margin:0 -10px 30px}
 .duo figure{float:left;width:50%;margin:0;padding:0 10px}
 .duo img{display:block;width:100%;border-radius:6px}
 .duo h2{font-size:34px;color:#9e1b22;margin:14px 0 4px}
 .duo p{margin:0;font-size:19px;line-height:1.45}
+.trio figure{width:33.33%}.trio h2{font-size:27px}.trio p{font-size:17px}
 #bon{border:3px dashed #9e1b22;border-radius:14px;background:#fffaf0;padding:32px 26px;text-align:center}
 #bon h2{font-size:46px;color:#9e1b22}
 #bon p{font-size:21px;line-height:1.45;margin:10px 0 0}
@@ -184,7 +185,7 @@ h1,h2{font-family:"Fete",Georgia,serif;font-weight:400;margin:0;line-height:1.15
   <defs><linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1530"/><stop offset=".7" stop-color="#1f3b66"/><stop offset="1" stop-color="#4a6a92"/></linearGradient>
   <g id="sapin"><path d="M0-120 34-62H18L46-18H26L58 30H-58L-26-18H-46L-18-62H-34Z" fill="#17463d"/><path d="M0-120 34-62 12-70 0-60-14-70-34-62ZM46-18 20-26 0-16-22-26-46-18-26-40H26ZM58 30 26 20 0 32-28 20-58 30-34 4H34Z" fill="#dbe8f2"/><path d="M-8 30H8V50H-8Z" fill="#4b3423"/></g></defs>
   <path d="M0 0H1000V1000H0Z" fill="url(#ciel)"/>
-  <path d="M772 172A58 58 0 1 1 706 252 52 52 0 0 0 772 172Z" fill="#f4e7c1" transform="translate(-40 -125)"/>
+  <path d="M772 172A58 58 0 1 1 706 252 52 52 0 0 0 772 172Z" fill="#f4e7c1" transform="translate(139 -109) scale(.7)"/>
   <g fill="#fff"><circle cx="120" cy="150" r="2.5"/><circle cx="260" cy="260" r="2"/><circle cx="340" cy="90" r="3"/><circle cx="480" cy="190" r="2"/><circle cx="560" cy="70" r="2.5"/><circle cx="640" cy="320" r="2"/><circle cx="880" cy="110" r="3"/><circle cx="930" cy="350" r="2"/><circle cx="60" cy="380" r="2.5"/><circle cx="410" cy="350" r="2"/></g>
   <path d="M0 760Q180 640 380 740T760 700 1000 750V1000H0Z" fill="#8fabc6"/>
   <use xlink:href="#sapin" href="#sapin" transform="translate(150 745) scale(.6)"/><use xlink:href="#sapin" href="#sapin" transform="translate(225 755) scale(.45)"/><use xlink:href="#sapin" href="#sapin" transform="translate(600 755) scale(.5)"/>
@@ -254,21 +255,25 @@ h1,h2{font-family:"Fete",Georgia,serif;font-weight:400;margin:0;line-height:1.15
 </section>
 
 <section class="scene" id="s7">
-  <div id="hero"><div class="ph" role="img" aria-label="Le Couvent des Minimes à Mane, son clocher et son bassin"></div><div class="ombre"></div>
+  <div id="hero"><div class="ph" role="img" aria-label="Le grand bassin en pierre du spa du Couvent des Minimes"></div><div class="ombre"></div>
     <div class="txt"><p>Titi, Coco, on vous envoie au…</p><h1>Couvent des Minimes</h1><p>2 h de spa et un repas bistronomique, rien que pour vous deux.</p><p style="font-size:17px">Faites glisser vers le bas ↓</p></div>
     <div class="portes" id="portes"><div class="porte pg"><i></i></div><div class="porte pd"><i></i></div></div></div>
   <div id="suite">
     <div class="duo">
-      <figure><img src="data:image/jpeg;base64,%%SPA%%" alt="Bassin de spa"><h2>2 heures de spa</h2><p>Peignoir, eau chaude et silence. La seule épreuve : ne pas s’endormir.</p></figure>
+      <figure><img src="data:image/jpeg;base64,%%SPA%%" alt="Cascade et bassin du spa"><h2>2 heures de spa</h2><p>Peignoir, eau chaude et silence. La seule épreuve : ne pas s’endormir.</p></figure>
       <figure><img src="data:image/jpeg;base64,%%TABLE%%" alt="Assiette gastronomique"><h2>Table bistronomique</h2><p>Un bon repas à deux. Personne ne cuisine, personne ne fait la vaisselle.</p></figure>
+    </div>
+    <div class="duo trio">
+      <figure><img src="data:image/jpeg;base64,%%CIEL%%" alt="Le couvent et son village vus du ciel"><h2>Le couvent</h2><p>400 ans, et toujours aucun robot.</p></figure>
+      <figure><img src="data:image/jpeg;base64,%%PATIO%%" alt="Le patio et sa charpente"><h2>Le patio</h2><p>Beaucoup de fauteuils. C’est bon signe.</p></figure>
+      <figure><img src="data:image/jpeg;base64,%%PISCINE%%" alt="La piscine extérieure et les jardins"><h2>Les jardins</h2><p>Pour digérer dignement.</p></figure>
     </div>
     <div id="bon"><h2>Bon pour Titi et Coco</h2>
       <p><b>2 h de spa et un repas bistronomique pour deux</b><br>Couvent des Minimes, à Mane en Haute-Provence</p>
       <p>Aucune chaussure dépareillée exigée.<br>Le bon officiel, à présenter sur place, est chez Greg.</p>
       <p class="sig">Joyeux Noël, je vous aime. Greg</p></div>
     <div id="fin"><button id="rejouer">Tout recommencer (oui, même les robots)</button><br>
-      Photos : le couvent, <a href="https://commons.wikimedia.org/wiki/File:Mane,_couvent_des_Minimes.jpg">Alpes de Haute Provence</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, recadrée. Spa et assiette : photos d’illustration,
-      <a href="https://commons.wikimedia.org/wiki/File:Indoor_pool_of_spa_with_open_door_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg">%%AUTEURSPA%%</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, et <a href="https://commons.wikimedia.org/wiki/File:Mainz,_dish_with_sauce_poured.jpg">Gerda Arendt</a>, CC0.</div>
+      Photos du couvent : © Le Couvent des Minimes, Hôtel &amp; Spa L’Occitane en Provence.<br>Assiette, photo d’illustration : <a href="https://commons.wikimedia.org/wiki/File:Mainz,_dish_with_sauce_poured.jpg">Gerda Arendt</a>, CC0.</div>
   </div>
 </section>
 
@@ -293,7 +298,8 @@ var ac=null,sortie=null,muet=false;
 function reveilSon(){
   if(!ac){var A=window.AudioContext||window.webkitAudioContext;if(!A)return;
     try{ac=new A();sortie=ac.createGain();sortie.gain.value=muet?0:.5;sortie.connect(ac.destination)}catch(e){ac=null;return}}
-  if(ac.state!=='running'&&ac.resume)ac.resume();
+  if(ac.state!=='running'&&ac.resume){var q=ac.resume();if(q&&q.then)q.then(relance)}
+  relance();
 }
 document.addEventListener('touchend',reveilSon,true);document.addEventListener('click',reveilSon,true);
 function note(f,quand,duree,type,vol){
@@ -308,7 +314,6 @@ function bruit(quand,duree,vol){
   var s=ac.createBufferSource(),g=ac.createGain();s.buffer=b;g.gain.value=vol;s.connect(g);g.connect(sortie);s.start(ac.currentTime+quand);
 }
 var S={
-  jingle:function(){var n=[659,659,659,0,659,659,659,0,659,784,523,587,659],i;for(i=0;i<n.length;i++)if(n[i])cloche(n[i]*2,i*.19+(i>10?.1:0),.2)},
   crac:function(){bruit(0,.12,.6);note(140,0,.2,'triangle',.5)},
   tada:function(){var a=[392,392,392,523,659,784],t=[0,.13,.26,.4,.4,.4],i;for(i=0;i<6;i++)note(a[i],t[i],i<3?.12:1,'sawtooth',.13)},
   rate:function(){note(196,0,.22,'square',.12);note(147,.2,.4,'square',.12)},
@@ -319,6 +324,33 @@ var S={
   final:function(){bruit(0,1.2,.5);var a=[262,392,523,659,784,1047],i;for(i=0;i<6;i++){note(a[i],.05,3.6,'triangle',.16)}
     var m=[784,1047,1319,1568,1319,1568,2093];for(i=0;i<7;i++)cloche(m[i],.5+i*.17,.2)}
 };
+
+/* ---------- musique de fond : airs traditionnels, joués à la boîte à musique ---------- */
+var N={G4:392,A4:440,B4:494,C5:523,D5:587,E5:659,F5:698,G5:784,A5:880,B5:988,C6:1047,D6:1175,E6:1319,F6:1397};
+/* air : [battement en secondes, temps par mesure, notes "hauteur:durée", basses par mesure] */
+var AIRS={
+ vive:[.31,4,'E5:1 E5:1 E5:2 E5:1 E5:1 E5:2 E5:1 G5:1 C5:1.5 D5:.5 E5:4 F5:1 F5:1 F5:1.5 F5:.5 F5:1 E5:1 E5:1 E5:1 E5:1 D5:1 D5:1 E5:1 D5:2 G5:2 E5:1 E5:1 E5:2 E5:1 E5:1 E5:2 E5:1 G5:1 C5:1.5 D5:.5 E5:4 F5:1 F5:1 F5:1.5 F5:.5 F5:1 E5:1 E5:1 E5:1 G5:1 G5:1 F5:1 D5:1 C5:4','C C C C F C G G C C C C F C G C'],
+ attente:[.4,4,'E5:1.5 G5:.5 B5:1 A5:1 G5:3 -:1 C5:1.5 E5:.5 G5:1 F5:1 E5:3 -:1 F5:1.5 A5:.5 C6:1 A5:1 B5:1.5 G5:.5 D5:2 E5:1 G5:1 F5:1 D5:1 C5:3 -:1','C C A A F G G C'],
+ nuit:[.5,3,'G5:1.5 A5:.5 G5:1 E5:3 G5:1.5 A5:.5 G5:1 E5:3 D6:2 D6:1 B5:3 C6:2 C6:1 G5:3 A5:2 A5:1 C6:1.5 B5:.5 A5:1 G5:1.5 A5:.5 G5:1 E5:3 A5:2 A5:1 C6:1.5 B5:.5 A5:1 G5:1.5 A5:.5 G5:1 E5:3 D6:2 D6:1 F6:1.5 D6:.5 B5:1 C6:3 E6:3 C6:1 G5:1 E5:1 G5:1.5 F5:.5 D5:1 C5:6','C C C C G G C C F F C C F F C C G G C C C G C C']
+};
+var ACC={C:[131,262,330,392],F:[175,262,349,440],G:[196,247,294,392],A:[110,262,330,440]};
+var mus=null,mGain=null,mNom='';
+function boiteAMusique(f,t,d,v){var o=ac.createOscillator(),p=ac.createOscillator(),g=ac.createGain(),h=ac.createGain();
+  o.type='triangle';o.frequency.value=f;p.type='sine';p.frequency.value=f*4;h.gain.value=.12;
+  g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+d);
+  o.connect(g);p.connect(h);h.connect(g);g.connect(mGain);o.start(t);p.start(t);o.stop(t+d+.02);p.stop(t+d+.02)}
+function partition(nom){var a=AIRS[nom],l=[],t=0,x=a[2].split(' '),i,n,b=a[3].split(' '),c,k;
+  for(i=0;i<x.length;i++){n=x[i].split(':');if(n[0]!=='-')l.push([t,N[n[0]],Math.max(.7,n[1]*a[0]*1.7),.2]);t+=+n[1]*a[0]}
+  for(i=0;i<b.length;i++){c=ACC[b[i]];l.push([i*a[1]*a[0],c[0],1.3,.22]);for(k=1;k<a[1];k++)l.push([(i*a[1]+k)*a[0],c[k],.6,.07])}
+  l.sort(function(p,q){return p[0]-q[0]});return{l:l,dur:t}}
+function musique(nom){mNom=nom||'';if(mus){clearInterval(mus);mus=null}
+  if(mGain){var v=mGain;v.gain.cancelScheduledValues(ac.currentTime);v.gain.setValueAtTime(v.gain.value,ac.currentTime);v.gain.linearRampToValueAtTime(0,ac.currentTime+.6);mGain=null;setTimeout(function(){v.disconnect()},900)}
+  if(!nom||!ac||ac.state!=='running')return;
+  mGain=ac.createGain();mGain.gain.value=.55;mGain.connect(sortie);var p=partition(nom),debut=ac.currentTime+.35,i=0;
+  mus=setInterval(function(){if(debut+p.dur*(i/p.l.length)<ac.currentTime-3){debut=ac.currentTime+.2;i=0}
+    while(debut+p.l[i][0]<ac.currentTime+1){var n=p.l[i],t=debut+n[0];if(t>=ac.currentTime)boiteAMusique(n[1],t,n[2],n[3]);if(++i>=p.l.length){i=0;debut+=p.dur}}},250)}
+function relance(){if(mNom&&!mus&&ac&&ac.state==='running'&&!document.hidden)musique(mNom)}
+document.addEventListener('visibilitychange',function(){if(!ac)return;if(document.hidden){if(ac.suspend)ac.suspend()}else if(ac.resume)ac.resume()});
 $('son').onclick=function(){muet=!muet;this.textContent=muet?'🔕':'🔔';if(sortie)sortie.gain.value=muet?0:.5};
 
 /* ---------- neige et confettis (un seul canvas, basse résolution pour le vieil iPad) ---------- */
@@ -342,13 +374,13 @@ function dessine(){
 /* ---------- navigation ---------- */
 var entrees={};
 function va(id){videTimers();var a=document.querySelectorAll('.scene'),i;for(i=0;i<a.length;i++)a[i].classList.remove('on');
-  $(id).classList.add('on');neige=(id!=='s7'&&id!=='s5');if(entrees[id])entrees[id]()}
+  $(id).classList.add('on');neige=(id!=='s7'&&id!=='s5');var air=id==='s5'?'attente':id==='s7'?'':'vive';if(id==='s7'||air!==mNom)musique(air);if(entrees[id])entrees[id]()}
 
 /* 1. enveloppe */
 entrees.s1=function(){var e=$('env');e.className='';voir($('invite1'),false);$('cachet').classList.remove('pret');$('cachet').disabled=true;
   apres(2700,function(){$('cachet').disabled=false;$('cachet').classList.add('pret');voir($('invite1'))})};
 $('cachet').onclick=function(){
-  var e=$('env');this.disabled=true;this.classList.remove('pret');voir($('invite1'),false);e.classList.add('casse');reveilSon();S.crac();apres(120,S.jingle);
+  var e=$('env');this.disabled=true;this.classList.remove('pret');voir($('invite1'),false);e.classList.add('casse');reveilSon();S.crac();
   apres(700,function(){e.classList.add('ouvre')});apres(1150,function(){e.classList.add('derriere')});
   apres(1650,function(){e.classList.add('sort')});apres(3000,function(){va('s2')})};
 
@@ -400,7 +432,7 @@ $('vrai').onclick=function(){S.ok();$('t4').textContent='Trouvé ! Mais attendez
 
 /* 5. captcha */
 var corps=$('corps'),pas=0;
-function boite(num,consigne,html){$('etape').textContent=num;$('consigne').textContent=consigne;corps.innerHTML=html;$('s5').scrollTop=0;$('pitie').style.display=pas>0&&pas<8?'':'none'}
+function boite(num,consigne,html){$('etape').textContent=num;$('consigne').textContent=consigne;corps.innerHTML=html;$('s5').scrollTop=0;$('pitie').style.display=pas>0&&pas<4?'':'none'}
 function dit(t,ok){var m=corps.querySelector('.msg');if(m){m.textContent=t;m.className='msg'+(ok?' ok':'')}ok?S.ok():S.rate()}
 function suivant(ms){var p=pas;apres(ms||0,function(){if(p===pas)lance(pas+1)})}
 function lance(n){pas=n;window.scrollTo(0,0);etapes[n]()}
@@ -427,27 +459,12 @@ var etapes=[
  function(){boite('Étape 2 sur 1','Recopiez cette phrase, sans trembler','<p class="phrase">'+PHRASE+'</p><input type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Recopiez la phrase"><button class="vert">Valider</button><div class="msg"></div>');
   var i=corps.querySelector('input'),n=0,fini=false;function v(){if(fini)return;if(simple(i.value)===simple(PHRASE)){fini=true;i.blur();dit('Parfait. Le pyjama nous a convaincus.',true);suivant(2200)}else{n++;dit(!i.value?'Une page blanche. Très artistique.':n>2?'Presque… Au pire, demandez pitié en bas.':'Il y a une faute. Un robot n’en ferait pas, c’est bon signe. Recommencez.')}}
   corps.querySelector('.vert').onclick=v;i.onkeydown=function(e){if(e.keyCode===13)v()}},
- function(){var m=PHRASE.split('').reverse().join('');boite('Étape 3 sur 2','Très bien. Maintenant, à l’envers','<p class="phrase">'+m+'</p><div class="msg"></div>');S.rate();
-  apres(4200,function(){dit('On plaisante. Respirez.',true);suivant(2200)})},
- function(){calcul('Étape 4 sur 3','Calcul mental. La calculatrice, c’est tricher','7 + 5 = ?',12,'Exact. C’était l’échauffement.')},
- function(){calcul('Étape 5 sur 3','Un peu plus corsé','12 × 3 − 6 = ?',30,'Impressionnant pour un 25 décembre.')},
- function(){calcul('Étape 6 sur 3','Niveau expert','(8 🦌 + 1 🎅) ÷ 3 🍫 × √🎄 = ?',null,'Exact ! On ne connaissait pas la réponse, merci.')},
- function(){grille('Étape 7 sur 4','Sélectionnez tous les chats',['🐱','🌵','🐈','🧀','🦁','🚜','🐟','😺','🥐'],function(s,n){
-   var ok=s.indexOf(0)>-1&&s.indexOf(2)>-1&&s.indexOf(7)>-1,trop=s.filter(function(x){return[0,2,4,7].indexOf(x)<0}).length;
-   if(ok&&!trop)return{ok:1,t:s.indexOf(4)>-1?'Le lion aussi ? Audacieux. On accepte.':'Bravo. Le lion est un peu vexé.'};if(n>2)return{ok:1,t:'Ce ne sont pas des chats, mais on admire la confiance.'};return{t:trop?'Vous avez un tracteur pour chat, vous ?':'Il manque un chat. Il s’est sûrement caché.'}})},
- function(){grille('Étape 8 sur 4','Sélectionnez les légumes qui vous jugent',['🥕','🥦','🌽','🍆','🥔','🥒','🍅','🍄','🌶️'],function(s,n){
+ function(){calcul('Étape 3 sur 2','Calcul mental. La calculatrice, c’est tricher','12 × 3 − 6 = ?',30,'Impressionnant pour un 25 décembre.')},
+ function(){grille('Étape 4 sur 2','Sélectionnez les légumes qui vous jugent',['🥕','🥦','🌽','🍆','🥔','🥒','🍅','🍄','🌶️'],function(s,n){
    if(n===1)return{t:s.indexOf(1)<0?'Vous avez oublié le brocoli. Il vous juge très fort.':'Il en manque un. Il vous regarde en ce moment.'};return{ok:1,t:'C’est ça. Surtout la pomme de terre.'}})},
- function(){var h='<div class="grille g4">',i;for(i=0;i<16;i++)h+='<button><b><em>❄️</em></b></button>';boite('Étape 9 sur 4','Cochez les 16 cases. Rien de plus simple',h+'</div><div class="msg"></div>');
-  $('pitie').style.display='';var b=corps.querySelectorAll('.grille button'),farces=0,fini=false,clics=0;
-  function nb(){return corps.querySelectorAll('.oui').length}
-  for(i=0;i<16;i++)b[i].onclick=function(){if(fini)return;var moi=this;S.bip();if(moi.classList.contains('oui'))return;moi.classList.add('oui');clics++;
-    if(nb()===16&&farces>=5){fini=true;dit('Seize cases, zéro raison. Vous êtes formidables.',true);suivant(2400);return}
-    if(farces<5&&(clics%4===0||nb()>=15)){farces++;apres(350,function(){var c=[].slice.call(corps.querySelectorAll('.oui')).filter(function(x){return x!==moi}),k;
-      for(k=0;k<2&&c.length;k++)c.splice(Math.floor(Math.random()*c.length),1)[0].classList.remove('oui');
-      dit(['Oups, deux cases se sont décochées.','Encore ? C’est le courant d’air.','Bizarre. Ne vous énervez pas.','On nous signale un lutin sur le réseau.','Promis, c’était la dernière fois.'][farces-1])})}}},
- function(){boite('Étape 10 sur 4','Vérification finale. Merci de patienter','<div class="pc">0 %</div><div class="barre"><div></div></div><p style="margin-top:14px;text-align:center" id="attente"></p><button class="vert cache">Recevoir enfin notre cadeau</button>');
+ function(){boite('Étape 5 sur 2','Vérification finale. Merci de patienter','<div class="pc">0 %</div><div class="barre"><div></div></div><p style="margin-top:14px;text-align:center" id="attente"></p><button class="vert cache">Recevoir enfin notre cadeau</button>');
   $('pitie').style.display='none';
-  var L=[[14,'Comptage des rennes…',900],[38,'Relecture de vos réponses…',1300],[61,'Fou rire de l’équipe…',1300],[87,'Pause café du lutin…',1500],[99,'Presque…',1900],[99,'Presque, presque…',1900],[12,'Ah. On a perdu le dossier.',2300],[58,'Retrouvé. Il était sous la dinde.',1500],[100,'Résultat : humains à 97 %. Les 3 % restants, c’est la bûche.',0]],n=0;
+  var L=[[24,'Comptage des rennes…',1000],[61,'Fou rire de l’équipe…',1300],[99,'Presque…',1700],[99,'Presque, presque…',1800],[12,'Ah. On a perdu le dossier.',2300],[58,'Retrouvé. Il était sous la dinde.',1500],[100,'Résultat : humains à 97 %. Les 3 % restants, c’est la bûche.',0]],n=0;
   (function f(){var l=L[n++];corps.querySelector('.pc').textContent=l[0]+' %';tr(corps.querySelector('.barre div'),'scaleX('+l[0]/100+')');$('attente').textContent=l[1];
     if(l[0]===12)S.rate();else S.bip();if(n<L.length)apres(l[2],f);else{S.tada();confettis(60,W/2,H*.4,13);var v=corps.querySelector('.vert');voir(v);v.onclick=function(){S.ok();va('s6')}}})()}
 ];
@@ -460,7 +477,7 @@ function tremble(c){var p=$('paquet');p.className='';void p.offsetWidth;p.classN
 $('paquet').onclick=function(){coups++;
   if(coups===1){tremble('t1');S.crac();$('mot').textContent='Il a bougé ! Encore !'}
   else if(coups===2){tremble('t2');S.crac();confettis(20,W/2,H*.55,10,true);$('mot').textContent='Plus fort !'}
-  else if(coups===3){this.disabled=true;tremble('t3');S.roulement(3.6);var n=3;$('mot').textContent='3';
+  else if(coups===3){this.disabled=true;tremble('t3');musique('');S.roulement(3.6);var n=3;$('mot').textContent='3';
     apres(1100,function(){$('mot').textContent='2'});apres(2200,function(){$('mot').textContent='1'});
     apres(3300,function(){$('mot').textContent='1 et demi…'});
     apres(4300,function(){$('paquet').className='';$('s6').classList.add('boum');$('mot').textContent='';S.final();confettis(120,W/2,H*.55,20,true);$('flash').style.transition='opacity .45s ease-in';$('flash').style.opacity=1});
@@ -470,7 +487,7 @@ $('paquet').onclick=function(){coups++;
 entrees.s7=function(){var s=$('s7');s.scrollTop=0;s.classList.remove('ouvert');$('portes').style.display='';$('flash').style.transition='opacity .9s ease-out';
   apres(150,function(){$('flash').style.opacity=0});apres(900,function(){s.classList.add('ouvert')});
   apres(3000,function(){confettis(80,W*.2,H*.3,15,true);confettis(80,W*.8,H*.3,15,true)});apres(3700,function(){$('portes').style.display='none'});
-  apres(4400,function(){confettis(70,W/2,H*.3,17)})};
+  apres(4400,function(){confettis(70,W/2,H*.3,17);musique('nuit')})};
 $('rejouer').onclick=function(){va('s1')};
 
 /* démarrage : ajouter #cadeau à l'adresse pour aller droit au cadeau */
